@@ -1,0 +1,4 @@
+#!/bin/bash
+# This script launches the Snake game
+
+python3 "$(dirname "$0")/snake.py" "$@"

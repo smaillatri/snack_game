@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Snake Game
+Comment=A simple snake game implemented in Python using pygame.
+Exec=snake-game
+Icon=snake
+Terminal=false
+Categories=Game;Arcade;
